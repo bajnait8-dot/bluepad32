@@ -1,2 +1,2 @@
 CSILLAGOK FÉNYE
-    * [Linux / macOS 
+💕💖💞
